@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Données de la compétition (non versionnées, voir data/README.md)
+data/*.csv
+
+# Artefacts écrits par CatBoost et Jupyter
+catboost_info/
+.ipynb_checkpoints/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Notes personnelles de relecture
+CORRECTIONS.md
